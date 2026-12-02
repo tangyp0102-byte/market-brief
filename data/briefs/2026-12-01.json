@@ -1,0 +1,144 @@
+{
+  "factsheet": {
+    "session": "2026-12-01",
+    "gate": {
+      "verdict": "pass",
+      "half_session": false,
+      "missing": [],
+      "stale": [],
+      "undefined": [],
+      "review": []
+    },
+    "regime": {
+      "id": null,
+      "name": "No clean signal",
+      "confidence": "none",
+      "intensity": 0.99,
+      "intensity_percentile": 0.76
+    },
+    "signals": [
+      {
+        "bloc": "equity",
+        "instrument": "spx",
+        "change": 0.81,
+        "unit": "%",
+        "z": 0.7,
+        "percentile": 0.57,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "dollar",
+        "instrument": "dxy",
+        "change": 0.37,
+        "unit": "%",
+        "z": 1.09,
+        "percentile": 0.73,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "gold",
+        "instrument": "gold",
+        "change": -1.04,
+        "unit": "%",
+        "z": -0.46,
+        "percentile": 0.41,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "energy",
+        "instrument": "wti",
+        "change": 4.87,
+        "unit": "%",
+        "z": 1.73,
+        "percentile": 0.91,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "industrial",
+        "instrument": "copper",
+        "change": 0.77,
+        "unit": "%",
+        "z": 0.59,
+        "percentile": 0.48,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "vol",
+        "instrument": "vix",
+        "change": -2.7,
+        "unit": "pt",
+        "z": -1.02,
+        "percentile": 0.77,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "credit",
+        "instrument": "credit_excess",
+        "change": -0.5,
+        "unit": "%",
+        "z": -1.6,
+        "percentile": 0.89,
+        "moved": true,
+        "quiet_vol": false
+      }
+    ],
+    "confirmations": [],
+    "largest_moves": [
+      {
+        "name": "iShares Investment Grade Corp Bond ETF",
+        "change": -1.08,
+        "unit": "%",
+        "z": -2.56,
+        "quiet_vol": false
+      },
+      {
+        "name": "WTI Crude (front)",
+        "change": 4.87,
+        "unit": "%",
+        "z": 1.73,
+        "quiet_vol": false
+      },
+      {
+        "name": "iShares High Yield Corp Bond ETF",
+        "change": -0.5,
+        "unit": "%",
+        "z": -1.61,
+        "quiet_vol": false
+      },
+      {
+        "name": "HY Credit Excess (duration-hedged)",
+        "change": -0.5,
+        "unit": "%",
+        "z": -1.6,
+        "quiet_vol": false
+      },
+      {
+        "name": "Industrials Sector",
+        "change": 1.84,
+        "unit": "%",
+        "z": 1.43,
+        "quiet_vol": false
+      },
+      {
+        "name": "USD/CHF",
+        "change": 0.58,
+        "unit": "%",
+        "z": 1.43,
+        "quiet_vol": false
+      }
+    ],
+    "notes": [
+      "Core blocs unavailable: rates. Not classified."
+    ]
+  },
+  "headline": "No clean signal. Composite intensity 0.99, above 76% of sessions.",
+  "body": "Largest moves by z-score:\n  iShares Investment Grade Corp Bond ETF: -1.08%  (z -2.56)\n  WTI Crude (front): +4.87%  (z +1.73)\n  iShares High Yield Corp Bond ETF: -0.50%  (z -1.61)\n  HY Credit Excess (duration-hedged): -0.50%  (z -1.60)\n  Industrials Sector: +1.84%  (z +1.43)\n  USD/CHF: +0.58%  (z +1.43)\n\nBlocs clearing their move threshold: dollar, energy, vol, credit.\n\nNo cross-asset signature was identified. Most sessions are noise.",
+  "generated": false,
+  "unverified_numbers": []
+}
