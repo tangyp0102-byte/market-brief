@@ -1,0 +1,194 @@
+{
+  "factsheet": {
+    "session": "2026-12-02",
+    "gate": {
+      "verdict": "pass",
+      "half_session": false,
+      "missing": [],
+      "stale": [],
+      "undefined": [],
+      "review": []
+    },
+    "regime": {
+      "id": null,
+      "name": "No clean signal",
+      "confidence": "none",
+      "intensity": 0.45,
+      "intensity_percentile": 0.18
+    },
+    "signals": [
+      {
+        "bloc": "equity",
+        "instrument": "spx",
+        "change": -0.04,
+        "unit": "%",
+        "z": 0.02,
+        "percentile": 0.01,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "rates",
+        "instrument": "ust_5y",
+        "change": 2.0,
+        "unit": "bp",
+        "z": 0.22,
+        "percentile": 0.17,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "bills",
+        "instrument": "ust_3m",
+        "change": 1.0,
+        "unit": "bp",
+        "z": 0.12,
+        "percentile": 0.26,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "curve",
+        "instrument": "ust_2s10s",
+        "change": -1.0,
+        "unit": "bp",
+        "z": -0.2,
+        "percentile": 0.17,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "real_rates",
+        "instrument": "ust_real_10y",
+        "change": 3.0,
+        "unit": "bp",
+        "z": 0.44,
+        "percentile": 0.35,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "inflation",
+        "instrument": "be_10y",
+        "change": -2.0,
+        "unit": "bp",
+        "z": -0.81,
+        "percentile": 0.61,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "dollar",
+        "instrument": "dxy",
+        "change": 0.27,
+        "unit": "%",
+        "z": 0.67,
+        "percentile": 0.53,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "gold",
+        "instrument": "gold",
+        "change": 1.43,
+        "unit": "%",
+        "z": 1.11,
+        "percentile": 0.77,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "energy",
+        "instrument": "wti",
+        "change": 0.67,
+        "unit": "%",
+        "z": 0.25,
+        "percentile": 0.22,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "industrial",
+        "instrument": "copper",
+        "change": 1.54,
+        "unit": "%",
+        "z": 1.01,
+        "percentile": 0.72,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "vol",
+        "instrument": "vix",
+        "change": -0.88,
+        "unit": "pt",
+        "z": -0.34,
+        "percentile": 0.37,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "credit",
+        "instrument": "credit_excess",
+        "change": 0.18,
+        "unit": "%",
+        "z": 0.8,
+        "percentile": 0.66,
+        "moved": false,
+        "quiet_vol": false
+      }
+    ],
+    "confirmations": [],
+    "largest_moves": [
+      {
+        "name": "USD/JPY",
+        "change": 0.69,
+        "unit": "%",
+        "z": 1.84,
+        "quiet_vol": false
+      },
+      {
+        "name": "USD/CHF",
+        "change": 0.67,
+        "unit": "%",
+        "z": 1.6,
+        "quiet_vol": false
+      },
+      {
+        "name": "Utilities Sector",
+        "change": 1.39,
+        "unit": "%",
+        "z": 1.38,
+        "quiet_vol": false
+      },
+      {
+        "name": "Silver (front)",
+        "change": 3.36,
+        "unit": "%",
+        "z": 1.38,
+        "quiet_vol": false
+      },
+      {
+        "name": "Health Care Sector",
+        "change": 1.69,
+        "unit": "%",
+        "z": 1.29,
+        "quiet_vol": false
+      },
+      {
+        "name": "Gold (front)",
+        "change": 1.43,
+        "unit": "%",
+        "z": 1.11,
+        "quiet_vol": false
+      }
+    ],
+    "notes": [
+      "Composite intensity 0.45 is below the 65% threshold of 0.85. Most sessions are noise, and this is one of them."
+    ]
+  },
+  "headline": "No clean signal. Composite intensity 0.45, above 18% of sessions.",
+  "body": "Largest moves by z-score:\n  USD/JPY: +0.69%  (z +1.84)\n  USD/CHF: +0.67%  (z +1.60)\n  Utilities Sector: +1.39%  (z +1.38)\n  Silver (front): +3.36%  (z +1.38)\n  Health Care Sector: +1.69%  (z +1.29)\n  Gold (front): +1.43%  (z +1.11)\n\nBlocs clearing their move threshold: gold, industrial.\n\nNo cross-asset signature was identified. Most sessions are noise.",
+  "generated": false,
+  "unverified_numbers": []
+}
