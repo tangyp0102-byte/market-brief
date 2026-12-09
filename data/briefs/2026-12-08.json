@@ -1,0 +1,194 @@
+{
+  "factsheet": {
+    "session": "2026-12-08",
+    "gate": {
+      "verdict": "pass",
+      "half_session": false,
+      "missing": [],
+      "stale": [],
+      "undefined": [],
+      "review": []
+    },
+    "regime": {
+      "id": null,
+      "name": "No clean signal",
+      "confidence": "none",
+      "intensity": 0.66,
+      "intensity_percentile": 0.43
+    },
+    "signals": [
+      {
+        "bloc": "equity",
+        "instrument": "spx",
+        "change": 0.48,
+        "unit": "%",
+        "z": 0.44,
+        "percentile": 0.4,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "rates",
+        "instrument": "ust_2y",
+        "change": 4.0,
+        "unit": "bp",
+        "z": 0.52,
+        "percentile": 0.44,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "bills",
+        "instrument": "ust_3m",
+        "change": 0.0,
+        "unit": "bp",
+        "z": -0.26,
+        "percentile": 0.37,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "curve",
+        "instrument": "ust_2s10s",
+        "change": -4.0,
+        "unit": "bp",
+        "z": -1.06,
+        "percentile": 0.74,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "real_rates",
+        "instrument": "ust_real_10y",
+        "change": -1.0,
+        "unit": "bp",
+        "z": -0.33,
+        "percentile": 0.26,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "inflation",
+        "instrument": "be_10y",
+        "change": 1.0,
+        "unit": "bp",
+        "z": 0.66,
+        "percentile": 0.53,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "dollar",
+        "instrument": "dxy",
+        "change": -0.33,
+        "unit": "%",
+        "z": -1.57,
+        "percentile": 0.88,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "gold",
+        "instrument": "gold",
+        "change": 0.32,
+        "unit": "%",
+        "z": 0.34,
+        "percentile": 0.32,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "energy",
+        "instrument": "wti",
+        "change": 0.86,
+        "unit": "%",
+        "z": 0.42,
+        "percentile": 0.35,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "industrial",
+        "instrument": "copper",
+        "change": 0.61,
+        "unit": "%",
+        "z": 0.48,
+        "percentile": 0.4,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "vol",
+        "instrument": "vix",
+        "change": -1.43,
+        "unit": "pt",
+        "z": -0.55,
+        "percentile": 0.56,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "credit",
+        "instrument": "credit_excess",
+        "change": 0.1,
+        "unit": "%",
+        "z": 0.51,
+        "percentile": 0.49,
+        "moved": false,
+        "quiet_vol": false
+      }
+    ],
+    "confirmations": [],
+    "largest_moves": [
+      {
+        "name": "EUR/USD",
+        "change": 0.46,
+        "unit": "%",
+        "z": 1.94,
+        "quiet_vol": false
+      },
+      {
+        "name": "US Dollar Index (reconstructed)",
+        "change": -0.33,
+        "unit": "%",
+        "z": -1.57,
+        "quiet_vol": false
+      },
+      {
+        "name": "USD/SEK",
+        "change": -0.52,
+        "unit": "%",
+        "z": -1.56,
+        "quiet_vol": false
+      },
+      {
+        "name": "Communication Services Sector",
+        "change": 1.69,
+        "unit": "%",
+        "z": 1.17,
+        "quiet_vol": false
+      },
+      {
+        "name": "Utilities Sector",
+        "change": -1.0,
+        "unit": "%",
+        "z": -1.1,
+        "quiet_vol": false
+      },
+      {
+        "name": "2s10s Curve Slope",
+        "change": -4.0,
+        "unit": "bp",
+        "z": -1.06,
+        "quiet_vol": false
+      }
+    ],
+    "notes": [
+      "Composite intensity 0.66 is below the 65% threshold of 0.85. Most sessions are noise, and this is one of them."
+    ]
+  },
+  "headline": "No clean signal. Composite intensity 0.66, above 43% of sessions.",
+  "body": "Largest moves by z-score:\n  EUR/USD: +0.46%  (z +1.94)\n  US Dollar Index (reconstructed): -0.33%  (z -1.57)\n  USD/SEK: -0.52%  (z -1.56)\n  Communication Services Sector: +1.69%  (z +1.17)\n  Utilities Sector: -1.00%  (z -1.10)\n  2s10s Curve Slope: -4.00bp  (z -1.06)\n\nBlocs clearing their move threshold: curve, dollar.\n\nNo cross-asset signature was identified. Most sessions are noise.",
+  "generated": false,
+  "unverified_numbers": []
+}
