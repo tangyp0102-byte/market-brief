@@ -1,0 +1,194 @@
+{
+  "factsheet": {
+    "session": "2026-12-10",
+    "gate": {
+      "verdict": "pass",
+      "half_session": false,
+      "missing": [],
+      "stale": [],
+      "undefined": [],
+      "review": []
+    },
+    "regime": {
+      "id": null,
+      "name": "No clean signal",
+      "confidence": "none",
+      "intensity": 0.81,
+      "intensity_percentile": 0.6
+    },
+    "signals": [
+      {
+        "bloc": "equity",
+        "instrument": "spx",
+        "change": -2.91,
+        "unit": "%",
+        "z": -2.21,
+        "percentile": 0.95,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "rates",
+        "instrument": "ust_30y",
+        "change": -1.0,
+        "unit": "bp",
+        "z": -0.19,
+        "percentile": 0.14,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "bills",
+        "instrument": "ust_3m",
+        "change": -2.0,
+        "unit": "bp",
+        "z": -1.03,
+        "percentile": 0.78,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "curve",
+        "instrument": "ust_2s10s",
+        "change": 1.0,
+        "unit": "bp",
+        "z": 0.38,
+        "percentile": 0.32,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "real_rates",
+        "instrument": "ust_real_10y",
+        "change": -1.0,
+        "unit": "bp",
+        "z": -0.26,
+        "percentile": 0.21,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "inflation",
+        "instrument": "be_10y",
+        "change": 2.0,
+        "unit": "bp",
+        "z": 1.16,
+        "percentile": 0.78,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "dollar",
+        "instrument": "dxy",
+        "change": -0.13,
+        "unit": "%",
+        "z": -0.79,
+        "percentile": 0.6,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "gold",
+        "instrument": "gold",
+        "change": -1.47,
+        "unit": "%",
+        "z": -0.77,
+        "percentile": 0.62,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "energy",
+        "instrument": "wti",
+        "change": -0.12,
+        "unit": "%",
+        "z": 0.08,
+        "percentile": 0.07,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "industrial",
+        "instrument": "copper",
+        "change": -1.86,
+        "unit": "%",
+        "z": -0.93,
+        "percentile": 0.68,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "vol",
+        "instrument": "vix",
+        "change": 5.5,
+        "unit": "pt",
+        "z": 1.95,
+        "percentile": 0.93,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "credit",
+        "instrument": "credit_excess",
+        "change": -0.51,
+        "unit": "%",
+        "z": -1.62,
+        "percentile": 0.9,
+        "moved": true,
+        "quiet_vol": false
+      }
+    ],
+    "confirmations": [],
+    "largest_moves": [
+      {
+        "name": "Materials Sector",
+        "change": -3.92,
+        "unit": "%",
+        "z": -3.21,
+        "quiet_vol": false
+      },
+      {
+        "name": "Invesco S&P 500 Equal Weight ETF",
+        "change": -2.75,
+        "unit": "%",
+        "z": -2.96,
+        "quiet_vol": false
+      },
+      {
+        "name": "Industrials Sector",
+        "change": -3.63,
+        "unit": "%",
+        "z": -2.67,
+        "quiet_vol": false
+      },
+      {
+        "name": "Financials Sector",
+        "change": -2.72,
+        "unit": "%",
+        "z": -2.45,
+        "quiet_vol": false
+      },
+      {
+        "name": "Henry Hub Natural Gas (front)",
+        "change": 8.94,
+        "unit": "%",
+        "z": 2.34,
+        "quiet_vol": false
+      },
+      {
+        "name": "Russell 2000",
+        "change": -2.99,
+        "unit": "%",
+        "z": -2.24,
+        "quiet_vol": false
+      }
+    ],
+    "notes": [
+      "Composite intensity 0.81 is below the 65% threshold of 0.85. Most sessions are noise, and this is one of them."
+    ]
+  },
+  "headline": "No clean signal. Composite intensity 0.81, above 60% of sessions.",
+  "body": "Largest moves by z-score:\n  Materials Sector: -3.92%  (z -3.21)\n  Invesco S&P 500 Equal Weight ETF: -2.75%  (z -2.96)\n  Industrials Sector: -3.63%  (z -2.67)\n  Financials Sector: -2.72%  (z -2.45)\n  Henry Hub Natural Gas (front): +8.94%  (z +2.34)\n  Russell 2000: -2.99%  (z -2.24)\n\nBlocs clearing their move threshold: equity, bills, inflation, vol, credit.\n\nNo cross-asset signature was identified. Most sessions are noise.",
+  "generated": false,
+  "unverified_numbers": []
+}
