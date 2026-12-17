@@ -1,0 +1,215 @@
+{
+  "factsheet": {
+    "session": "2026-12-16",
+    "gate": {
+      "verdict": "pass",
+      "half_session": false,
+      "missing": [],
+      "stale": [],
+      "undefined": [],
+      "review": []
+    },
+    "regime": {
+      "id": "reflation",
+      "name": "Reflation / good growth",
+      "confidence": "strong",
+      "intensity": 1.03,
+      "intensity_percentile": 0.78
+    },
+    "signals": [
+      {
+        "bloc": "equity",
+        "instrument": "spx",
+        "change": 1.17,
+        "unit": "%",
+        "z": 1.02,
+        "percentile": 0.73,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "rates",
+        "instrument": "ust_30y",
+        "change": 6.0,
+        "unit": "bp",
+        "z": 1.22,
+        "percentile": 0.79,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "bills",
+        "instrument": "ust_3m",
+        "change": 0.0,
+        "unit": "bp",
+        "z": -0.19,
+        "percentile": 0.31,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "curve",
+        "instrument": "ust_2s10s",
+        "change": 2.0,
+        "unit": "bp",
+        "z": 0.64,
+        "percentile": 0.5,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "real_rates",
+        "instrument": "ust_real_10y",
+        "change": 4.0,
+        "unit": "bp",
+        "z": 0.74,
+        "percentile": 0.57,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "inflation",
+        "instrument": "be_10y",
+        "change": 2.0,
+        "unit": "bp",
+        "z": 1.19,
+        "percentile": 0.79,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "dollar",
+        "instrument": "dxy",
+        "change": -0.07,
+        "unit": "%",
+        "z": -0.55,
+        "percentile": 0.44,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "gold",
+        "instrument": "gold",
+        "change": -1.21,
+        "unit": "%",
+        "z": -0.59,
+        "percentile": 0.52,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "energy",
+        "instrument": "wti",
+        "change": 4.56,
+        "unit": "%",
+        "z": 1.76,
+        "percentile": 0.91,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "industrial",
+        "instrument": "copper",
+        "change": 3.18,
+        "unit": "%",
+        "z": 2.04,
+        "percentile": 0.94,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "vol",
+        "instrument": "vix",
+        "change": -1.63,
+        "unit": "pt",
+        "z": -0.63,
+        "percentile": 0.61,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "credit",
+        "instrument": "credit_excess",
+        "change": 0.24,
+        "unit": "%",
+        "z": 1.04,
+        "percentile": 0.76,
+        "moved": true,
+        "quiet_vol": false
+      }
+    ],
+    "confirmations": [
+      {
+        "id": "cyclicals_lead",
+        "holds": true,
+        "detail": "cyclicals +0.21% vs defensives +0.07%"
+      },
+      {
+        "id": "curve_steepens",
+        "holds": true,
+        "detail": "2s10s +2.0bp"
+      },
+      {
+        "id": "copper_gold_up",
+        "holds": true,
+        "detail": "copper +3.18% vs gold -1.21%"
+      },
+      {
+        "id": "energy_up",
+        "holds": true,
+        "detail": "wti +4.56%"
+      }
+    ],
+    "largest_moves": [
+      {
+        "name": "USD/CNY (onshore, PBoC-managed)",
+        "change": 0.33,
+        "unit": "%",
+        "z": 3.72,
+        "quiet_vol": false
+      },
+      {
+        "name": "Copper / Gold Ratio",
+        "change": 4.45,
+        "unit": "%",
+        "z": 3.24,
+        "quiet_vol": false
+      },
+      {
+        "name": "Copper (front)",
+        "change": 3.18,
+        "unit": "%",
+        "z": 2.04,
+        "quiet_vol": false
+      },
+      {
+        "name": "WTI Crude (front)",
+        "change": 4.56,
+        "unit": "%",
+        "z": 1.76,
+        "quiet_vol": false
+      },
+      {
+        "name": "5y Inflation Breakeven",
+        "change": 4.0,
+        "unit": "bp",
+        "z": 1.54,
+        "quiet_vol": false
+      },
+      {
+        "name": "Technology Sector",
+        "change": 2.99,
+        "unit": "%",
+        "z": 1.3,
+        "quiet_vol": false
+      }
+    ],
+    "notes": [
+      "yields and equities rise together on stronger growth expectations"
+    ]
+  },
+  "headline": "Reflation / good growth (strong confidence).",
+  "body": "WHAT MOVED\n\nThe S&P 500 rose 1.17 percent while the 30-year Treasury yield climbed 6.0 basis points, with copper surging 3.18 percent and WTI crude jumping 4.56 percent. The 10-year breakeven inflation rate moved up 2.0 basis points, and credit excess spreads widened by 0.24 percent, all consistent with a reflation regime at strong confidence.\n\nLIKELY DRIVER\n\nThe pattern suggests an environment where growth expectations are strengthening. Cyclical equities outperformed defensives, the yield curve steepened by 2.0 basis points, copper outpaced gold by a 4.45 percent differential, and energy rallied sharply\u2014all typical of reflationary conditions where investors rotate into economically sensitive assets and expect higher nominal activity. Real rates on the 10-year rose 4.0 basis points while breakeven inflation moved higher, implying both real growth and inflation expectations are moving in the same direction.\n\nWHAT TO WATCH\n\nConfirm this reading if the 2s10s curve continues steepening and cyclical outperformance persists. Watch whether the 3-month bill rate remains anchored near its current 0.0 basis point change, as a substantial move there could signal shifting expectations about near-term policy or terminal rates.",
+  "generated": true,
+  "unverified_numbers": []
+}
