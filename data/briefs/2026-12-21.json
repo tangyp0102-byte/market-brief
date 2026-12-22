@@ -1,0 +1,194 @@
+{
+  "factsheet": {
+    "session": "2026-12-21",
+    "gate": {
+      "verdict": "pass",
+      "half_session": false,
+      "missing": [],
+      "stale": [],
+      "undefined": [],
+      "review": []
+    },
+    "regime": {
+      "id": null,
+      "name": "No clean signal",
+      "confidence": "none",
+      "intensity": 0.52,
+      "intensity_percentile": 0.27
+    },
+    "signals": [
+      {
+        "bloc": "equity",
+        "instrument": "spx",
+        "change": 0.66,
+        "unit": "%",
+        "z": 0.52,
+        "percentile": 0.46,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "rates",
+        "instrument": "ust_2y",
+        "change": 5.0,
+        "unit": "bp",
+        "z": 0.77,
+        "percentile": 0.61,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "bills",
+        "instrument": "ust_3m",
+        "change": 3.0,
+        "unit": "bp",
+        "z": 1.09,
+        "percentile": 0.8,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "curve",
+        "instrument": "ust_2s10s",
+        "change": -1.0,
+        "unit": "bp",
+        "z": -0.26,
+        "percentile": 0.22,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "real_rates",
+        "instrument": "ust_real_10y",
+        "change": 3.0,
+        "unit": "bp",
+        "z": 0.53,
+        "percentile": 0.42,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "inflation",
+        "instrument": "be_10y",
+        "change": 1.0,
+        "unit": "bp",
+        "z": 0.61,
+        "percentile": 0.5,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "dollar",
+        "instrument": "dxy",
+        "change": 0.29,
+        "unit": "%",
+        "z": 0.68,
+        "percentile": 0.53,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "gold",
+        "instrument": "gold",
+        "change": -1.13,
+        "unit": "%",
+        "z": -0.51,
+        "percentile": 0.45,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "energy",
+        "instrument": "wti",
+        "change": 0.21,
+        "unit": "%",
+        "z": 0.14,
+        "percentile": 0.12,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "industrial",
+        "instrument": "copper",
+        "change": 2.02,
+        "unit": "%",
+        "z": 1.3,
+        "percentile": 0.81,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "vol",
+        "instrument": "vix",
+        "change": -0.39,
+        "unit": "pt",
+        "z": -0.15,
+        "percentile": 0.17,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "credit",
+        "instrument": "credit_excess",
+        "change": 0.29,
+        "unit": "%",
+        "z": 1.11,
+        "percentile": 0.79,
+        "moved": true,
+        "quiet_vol": false
+      }
+    ],
+    "confirmations": [],
+    "largest_moves": [
+      {
+        "name": "Copper / Gold Ratio",
+        "change": 3.19,
+        "unit": "%",
+        "z": 2.25,
+        "quiet_vol": false
+      },
+      {
+        "name": "Consumer Staples Sector",
+        "change": -2.11,
+        "unit": "%",
+        "z": -1.93,
+        "quiet_vol": false
+      },
+      {
+        "name": "Copper (front)",
+        "change": 2.02,
+        "unit": "%",
+        "z": 1.3,
+        "quiet_vol": false
+      },
+      {
+        "name": "HY Credit Excess (duration-hedged)",
+        "change": 0.29,
+        "unit": "%",
+        "z": 1.11,
+        "quiet_vol": false
+      },
+      {
+        "name": "US 3M Treasury",
+        "change": 3.0,
+        "unit": "bp",
+        "z": 1.09,
+        "quiet_vol": false
+      },
+      {
+        "name": "Equal Weight / Cap Weight",
+        "change": -0.67,
+        "unit": "%",
+        "z": -1.05,
+        "quiet_vol": false
+      }
+    ],
+    "notes": [
+      "Composite intensity 0.52 is below the 65% threshold of 0.85. Most sessions are noise, and this is one of them."
+    ]
+  },
+  "headline": "No clean signal. Composite intensity 0.52, above 27% of sessions.",
+  "body": "Largest moves by z-score:\n  Copper / Gold Ratio: +3.19%  (z +2.25)\n  Consumer Staples Sector: -2.11%  (z -1.93)\n  Copper (front): +2.02%  (z +1.30)\n  HY Credit Excess (duration-hedged): +0.29%  (z +1.11)\n  US 3M Treasury: +3.00bp  (z +1.09)\n  Equal Weight / Cap Weight: -0.67%  (z -1.05)\n\nBlocs clearing their move threshold: bills, industrial, credit.\n\nNo cross-asset signature was identified. Most sessions are noise.",
+  "generated": false,
+  "unverified_numbers": []
+}
