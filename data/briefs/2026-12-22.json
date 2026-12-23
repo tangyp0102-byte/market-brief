@@ -1,0 +1,184 @@
+{
+  "factsheet": {
+    "session": "2026-12-22",
+    "gate": {
+      "verdict": "pass",
+      "half_session": false,
+      "missing": [],
+      "stale": [],
+      "undefined": [],
+      "review": []
+    },
+    "regime": {
+      "id": null,
+      "name": "No clean signal",
+      "confidence": "none",
+      "intensity": 0.49,
+      "intensity_percentile": 0.22
+    },
+    "signals": [
+      {
+        "bloc": "equity",
+        "instrument": "spx",
+        "change": -0.42,
+        "unit": "%",
+        "z": -0.24,
+        "percentile": 0.24,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "rates",
+        "instrument": "ust_2y",
+        "change": -1.0,
+        "unit": "bp",
+        "z": -0.17,
+        "percentile": 0.2,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "bills",
+        "instrument": "ust_3m",
+        "change": 0.0,
+        "unit": "bp",
+        "z": -0.18,
+        "percentile": 0.3,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "curve",
+        "instrument": "ust_2s10s",
+        "change": 1.0,
+        "unit": "bp",
+        "z": 0.36,
+        "percentile": 0.3,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "real_rates",
+        "instrument": "ust_real_10y",
+        "change": -1.0,
+        "unit": "bp",
+        "z": -0.25,
+        "percentile": 0.21,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "inflation",
+        "instrument": "be_10y",
+        "change": 1.0,
+        "unit": "bp",
+        "z": 0.62,
+        "percentile": 0.51,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "dollar",
+        "instrument": "dxy",
+        "change": -0.2,
+        "unit": "%",
+        "z": -0.9,
+        "percentile": 0.65,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "gold",
+        "instrument": "gold",
+        "change": -0.41,
+        "unit": "%",
+        "z": -0.12,
+        "percentile": 0.12,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "energy",
+        "instrument": "wti",
+        "change": 2.64,
+        "unit": "%",
+        "z": 1.0,
+        "percentile": 0.73,
+        "moved": true,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "industrial",
+        "instrument": "copper",
+        "change": 0.89,
+        "unit": "%",
+        "z": 0.65,
+        "percentile": 0.52,
+        "moved": false,
+        "quiet_vol": false
+      },
+      {
+        "bloc": "vol",
+        "instrument": "vix",
+        "change": 0.35,
+        "unit": "pt",
+        "z": 0.11,
+        "percentile": 0.13,
+        "moved": false,
+        "quiet_vol": false
+      }
+    ],
+    "confirmations": [],
+    "largest_moves": [
+      {
+        "name": "USD/CAD",
+        "change": -0.4,
+        "unit": "%",
+        "z": -1.5,
+        "quiet_vol": false
+      },
+      {
+        "name": "USD/MXN",
+        "change": -0.84,
+        "unit": "%",
+        "z": -1.39,
+        "quiet_vol": false
+      },
+      {
+        "name": "AUD/USD",
+        "change": 0.45,
+        "unit": "%",
+        "z": 1.19,
+        "quiet_vol": false
+      },
+      {
+        "name": "5y Inflation Breakeven",
+        "change": 3.0,
+        "unit": "bp",
+        "z": 1.12,
+        "quiet_vol": false
+      },
+      {
+        "name": "WTI Crude (front)",
+        "change": 2.64,
+        "unit": "%",
+        "z": 1.0,
+        "quiet_vol": false
+      },
+      {
+        "name": "EUR/USD",
+        "change": 0.24,
+        "unit": "%",
+        "z": 0.98,
+        "quiet_vol": false
+      }
+    ],
+    "notes": [
+      "Composite intensity 0.49 is below the 65% threshold of 0.85. Most sessions are noise, and this is one of them."
+    ]
+  },
+  "headline": "No clean signal. Composite intensity 0.49, above 22% of sessions.",
+  "body": "Largest moves by z-score:\n  USD/CAD: -0.40%  (z -1.50)\n  USD/MXN: -0.84%  (z -1.39)\n  AUD/USD: +0.45%  (z +1.19)\n  5y Inflation Breakeven: +3.00bp  (z +1.12)\n  WTI Crude (front): +2.64%  (z +1.00)\n  EUR/USD: +0.24%  (z +0.98)\n\nBlocs clearing their move threshold: energy.\n\nNo cross-asset signature was identified. Most sessions are noise.",
+  "generated": false,
+  "unverified_numbers": []
+}
